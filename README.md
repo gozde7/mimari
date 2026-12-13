@@ -148,5 +148,6 @@ sequenceDiagram
 
 ## Ekip
 | Ad Soyad | Öğrenci No | GitHub |
-|----------|-----------|--------|
-| ... | ... | https://github.com/... |
+|gözde aydoğdu|1240505030||https://github.com/gozde7|
+| ırmak sağır |1240505006| |(https://github.com/Irmak258|
+| beyzanur gayır |1240505060| |https://github.com/beyzagayir|
